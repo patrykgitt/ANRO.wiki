@@ -31,7 +31,7 @@ Uruchomienie całego zadania
 
 Model robota ruchomego należy użyć komendy 
 
-> roslaunch zadanie2 dynamic.launch 
+> roslaunch zadanie2i3 dynamic.launch 
 
 Uruchomienie węzła NONKDL_DKIN
 > ./devel/lib/zadanie2i3/NONKDL 
