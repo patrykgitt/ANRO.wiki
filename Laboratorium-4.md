@@ -1,22 +1,32 @@
 # Pliki źródłowe
-* src/NONKDL.cpp
+* src/jint.cpp
 
-Oblicza pozycję końcówki manipulatora (bez użycia biblioteki KDL) i publikuje ją.
+Węzeł jint interpolujący trajektorię końcówki mnipulatora w przestrzeni konfiguracyjnej.
 
-* src/KDL.cpp
+* src/oint.cpp
+Węzeł oint interpolujący trajektorię układu niezwiązanego z robotem w przestrzeni konfiguracyjnej.
 
-Oblicza pozycję końcówki manipulatora (wykorzystując bibliotekę KDL) i publikuje ją.
-* urdf/dynamic.urdf
+* srv/jint_control_srv.srv
 
-Model dynamiczny.
-* rviz/my_robot.rviz
+Serwis używany przy zadawaniu celu węzłowi jint.
+
+* srv/oint_control_srv.srv
+
+Serwis używany przy zadawaniu celu węzłowi oint.
+* urdf.rviz
 
 Plik konfiguracyjny rviz (do wizualizacji)
-* launch/zadanie3.launch
+* urdf2.rviz
 
-Uruchamia wizualizację robota oraz utworzone węzły.
+Plik konfiguracyjny rviz (do wizualizacji drugiej części zadania)
 
+* launch/zadanie4.launch
 
+Uruchamia wizualizację robota oraz węzeł jint.
+
+* launch/zadanie4_2.launch
+
+Uruchamia wizualizację układu niezwiązanego z robotem oraz węzeł oint.
 # Komunikacja
 
 ![](http://i64.tinypic.com/122ypzp.png)
@@ -25,16 +35,16 @@ Uruchamia wizualizację robota oraz utworzone węzły.
 W katalogu catkin_ws wydać polecenie:
 > source devel/setup.bash
 
-Uruchomienie całego zadania
+Uruchomienie pierwszej części (jint)
 
-> roslaunch zadanie2i3 zadanie3.launch 
+> roslaunch zadanie4 zadanie4.launch 
 
-Model robota ruchomego należy użyć komendy 
+Uruchomienie pierwszej części (oint) 
 
-> roslaunch zadanie2i3 dynamic.launch 
+> roslaunch zadanie4 zadanie4_2.launch 
 
-Uruchomienie węzła NONKDL_DKIN
-> ./devel/lib/zadanie2i3/NONKDL 
+Uruchomienie węzła jint
+> ./devel/lib/zadanie4/jint 
 
-Uruchomienie węzła KDL_DKIN
-> ./devel/lib/zadanie2i3/KDL
+Uruchomienie węzła oint
+> ./devel/lib/zadanie4/oint
