@@ -4,6 +4,7 @@
 Węzeł jint interpolujący trajektorię końcówki mnipulatora w przestrzeni konfiguracyjnej.
 
 * src/oint.cpp
+
 Węzeł oint interpolujący trajektorię układu niezwiązanego z robotem w przestrzeni konfiguracyjnej.
 
 * srv/jint_control_srv.srv
@@ -29,7 +30,9 @@ Uruchamia wizualizację robota oraz węzeł jint.
 Uruchamia wizualizację układu niezwiązanego z robotem oraz węzeł oint.
 # Komunikacja
 
-![](http://i64.tinypic.com/122ypzp.png)
+![](http://i67.tinypic.com/ir0zdy.png)
+
+![](http://i66.tinypic.com/2lse9ae.png)
 
 # Uruchamianie
 W katalogu catkin_ws wydać polecenie:
