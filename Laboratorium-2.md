@@ -33,11 +33,11 @@ W katalogu catkin_ws wydać polecenie:
 
 Model robota statycznego-należy użyć komendy 
 
-> roslaunch zadanie2 static.launch 
+> roslaunch zadanie2i3 static.launch 
 
 Model robota ruchomego należy użyć komendy 
 
-> roslaunch zadanie2 dynamic.launch 
+> roslaunch zadanie2i3 dynamic.launch 
 
 Aby zamienić dh na urdf (RPY)
 w katalogu catkin_ws (po inicjalizacji przestrzeni roboczej poleceniem catkin_make) wpisujemy polecenie:
