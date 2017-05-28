@@ -24,7 +24,7 @@ Uruchamia wizualizację robota oraz węzeł IKIN, OINT2 oraz robot_state_publish
 
 # Komunikacja
 
-![](http://i64.tinypic.com/2ed9mqg.png)
+![](https://preview.ibb.co/hJzaTF/rosgraph.png)
 
 # Uruchamianie
 W katalogu catkin_ws wydać polecenie:
