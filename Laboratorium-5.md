@@ -13,7 +13,7 @@ Węzeł OINT2 interpolujący trajektorię w przestrzeni konfiguracyjnej.
 
 * srv/oint_control_srv.srv
 
-Serwis używany przy zadawaniu celu węzłowi oint.
+Serwis używany przy zadawaniu celu węzłowi OINT2.
 * urdf.rviz
 
 Plik konfiguracyjny rviz (do wizualizacji)
@@ -24,9 +24,7 @@ Uruchamia wizualizację robota oraz węzeł IKIN, OINT2 oraz robot_state_publish
 
 # Komunikacja
 
-![](http://i67.tinypic.com/ir0zdy.png)
-
-![](http://i66.tinypic.com/2lse9ae.png)
+![](http://i64.tinypic.com/2ed9mqg.png)
 
 # Uruchamianie
 W katalogu catkin_ws wydać polecenie:
