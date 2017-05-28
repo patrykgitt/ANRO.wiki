@@ -41,4 +41,4 @@ Model robota ruchomego należy użyć komendy
 
 Aby zamienić dh na urdf (RPY)
 w katalogu catkin_ws (po inicjalizacji przestrzeni roboczej poleceniem catkin_make) wpisujemy polecenie:
-> ./devel/lib/zadanie2/convert 
+> ./devel/lib/zadanie2i3/convert 
