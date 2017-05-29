@@ -56,5 +56,5 @@ Przykładowa komenda do węzła oint:
 > rosservice call /oint_control_srv "{x: 0.0, y: 0.0, z: 0.0, czasRuchu: 0.0, xkat: 0.0, ykat: 0.0, zkat: 0.0}" 
 
 Przykładowa komenda do węzła jint:
-> rosservice call /jint_control_srv "{pozycjaZadana1: 0.0, pozycjaZadana2: 0.0, pozycjaZadana3: 0.0, czasRuchu: 0.0, > rodzaj: ''}" 
+> rosservice call /jint_control_srv "{x: 0.0, y: 0.0, z: 0.0, czasRuchu: 0.0,  rodzaj: ''}" 
 
