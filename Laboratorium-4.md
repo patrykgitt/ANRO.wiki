@@ -53,13 +53,15 @@ Uruchomienie węzła oint
 > ./devel/lib/zadanie4/oint
 
 Przykładowa komenda do węzła oint:
-> rosservice call /oint_control_srv "{x: 0.0, y: 0.0, z: 0.0, czasRuchu: 0.0, xkat: 0.0, ykat: 0.0, zkat: 0.0}" 
+> rosservice call /oint_control_srv "{x: 0.0, y: 0.0, z: 0.0, czasRuchu: 2.0, xkat: 0.0, ykat: 0.0, zkat: 0.0}" 
 
 Przykładowa komenda do węzła jint:
-> rosservice call /jint_control_srv "{pozycjaZadana1: 0.0, pozycjaZadana2: 0.0, pozycjaZadana3: 0.0, czasRuchu: 0.0, rodzaj: ''}" 
+> rosservice call /jint_control_srv "{pozycjaZadana1: 0.0, pozycjaZadana2: 0.0, pozycjaZadana3: 0.0, czasRuchu: 2.0, rodzaj: ''}" 
 
 pozycjaZadana1 - teta 1
+
 pozycjaZadana2 - teta 2
-pozycjaZadana3 - teta 3
+
+pozycjaZadana3 - d 3
 
 
