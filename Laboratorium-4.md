@@ -56,9 +56,15 @@ Przykładowa komenda do węzła oint:
 > rosservice call /oint_control_srv x y z czasRuchu xkat ykat zkat
 
 float64 x 
+
 float64 y
+
 float64 z
+
 float64 czasRuchu
+
 float64 xkat 
+
 float64 ykat
+
 float64 zkat
